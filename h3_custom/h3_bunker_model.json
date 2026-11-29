@@ -45,9 +45,9 @@
         "type": "loras"
     },
     {
-        "name": "DasiwaMinimaxH3_dasiwaHybridV4Turbo_3281858.safetensors",
-        "url": "https://huggingface.co/vjump21848/model-collection/resolve/main/DasiwaMinimaxH3_dasiwaHybridV4Turbo_3281858.safetensors",
-        "type": "diffusion_models"
+        "name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "type": "text_encoders"
     },
     {
         "name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
