@@ -93,5 +93,10 @@
         "name": "minimax_h3_taomate_3step_lora_avg_rank_19_bf16.safetensors",
         "url": "https://huggingface.co/Kijai/MiniMax-H3_comfy/resolve/main/loras/minimax_h3_taomate_3step_lora_avg_rank_19_bf16.safetensors",
         "type": "loras"
+    },
+    {
+        "name": "minimax_h3_ref2v_turbo_fusion_8step_v1.0_lite_r32_pruned_comfyui.safetensors",
+        "url": "https://huggingface.co/lightx2v/Minimax-H3-Turbo-Fusion/resolve/main/pruned/minimax_h3_ref2v_turbo_fusion_8step_v1.0_lite_r32_pruned_comfyui.safetensors",
+        "type": "loras"
     }
 ]
