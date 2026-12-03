@@ -60,5 +60,15 @@
             "name": "Minimax H3 Image",
             "url": "https://raw.githubusercontent.com/vjumpkung/vjump-runpod-notebooks-and-script/refs/heads/main/resource_list/minimax_h3_image_int8_convrot.json"
         }
+    ],
+    "H3 LoRAs": [
+        {
+            "name": "Minimax H3 Chracter Swap LoRA",
+            "url": "https://gist.githubusercontent.com/vjumpkung/6442476be34971da8d5ef9accdb758f4/raw/7a3c4ff391761a6bfc5a09e027114a0e251328f9/h3_character_swap.json"
+        },
+        {
+            "name": "Minimax H3 Motion Transfer LoRA",
+            "url": "https://gist.githubusercontent.com/vjumpkung/94dd12a0138f7a2c1b981b42c0847478/raw/0b736da15a92796da3e0988074e3f0a4ea187aba/h3_motion_transfer.json"
+        }
     ]
 }
