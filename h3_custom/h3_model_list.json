@@ -1,0 +1,52 @@
+{
+    "DaSiWa MiniMax H3": [
+        {
+            "name": "GXS V5",
+            "url": "https://gist.githubusercontent.com/vjumpkung/11eafd95b6115bc48eee5e40b5ddb8cd/raw/36a06582a053d13a493ca78b13263511afd0b98e/dasiwa5.json"
+        },
+        {
+            "name": "GXS V5 Turbo",
+            "url": "https://gist.githubusercontent.com/vjumpkung/8bd78ee62e101425c0de458a2e4137fb/raw/428d5b19f2c91b99f1a73c79b8bcf3aa59c624a6/dasiwa5turbo.json"
+        }
+    ],
+    "Fast H3": [
+        {
+            "name": "FastH3 Omni",
+            "url": "https://gist.githubusercontent.com/vjumpkung/ae66936c9ac63148be77b74b46b845e9/raw/d0e63259322349cce20d8927d1981cf574891a4d/fasth3omni.json"
+        }
+    ],
+    "Singularity": [
+        {
+            "name": "version 1.3",
+            "url": "https://gist.githubusercontent.com/vjumpkung/3dc1a35e8fc913a250d30b900bd9fe99/raw/afe16363e9aacd6fe4460347b09ba1d4e882ec2c/sin13.json"
+        },
+        {
+            "name": "version 2",
+            "url": "https://gist.githubusercontent.com/vjumpkung/dfa0dfa8ce32e49ceff1182ff8d76ee1/raw/c3929334727f4844a7b5c1391430a0408c8aa149/sin2.json"
+        }
+    ],
+    "Pi-H3 LoRA": [
+        {
+            "name": "Version 1.5 LoRA",
+            "url": "https://gist.githubusercontent.com/vjumpkung/933b8398ca7853008d59017c425aa539/raw/99ccb675e92373e62ff67f7c25c85a8f7549da28/pi1_5.json"
+        }
+    ],
+    "Seedream LoRA": [
+        {
+            "name": "Seedream LoRA",
+            "url": "https://gist.githubusercontent.com/vjumpkung/1aab14628d15d0e46fd1accb193697f7/raw/bf1f77a7eb58bb50fbb59bc74ff9c1b3e8270860/seedreamlora.json"
+        }
+    ],
+    "Qwen Image": [
+        {
+            "name": "Qwen Image 2.1 + Turbo LoRA",
+            "url": "https://gist.githubusercontent.com/vjumpkung/8d04a807cf466320e805ce4a704a9351/raw/bba3f52f048d8ecdfc1b5340845325afbfff2568/qwen21turbo.json"
+        }
+    ],
+    "H3 Image": [
+        {
+            "name": "Minimax H3 Image",
+            "url": "https://raw.githubusercontent.com/vjumpkung/vjump-runpod-notebooks-and-script/refs/heads/main/resource_list/minimax_h3_image_int8_convrot.json"
+        }
+    ]
+}
