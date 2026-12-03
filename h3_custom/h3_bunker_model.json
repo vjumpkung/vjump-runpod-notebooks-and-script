@@ -68,5 +68,10 @@
         "name": "minimax_h3_DMAD_4step_full_lora_avg_rank_39_bf16.safetensors",
         "url": "https://huggingface.co/Kijai/MiniMax-H3-experimental/resolve/main/loras/minimax_h3_DMAD_4step_full_lora_avg_rank_39_bf16.safetensors",
         "type": "loras"
+    },
+    {
+        "name": "film_net_fp16.safetensors",
+        "url": "https://huggingface.co/Comfy-Org/Frame-Interpolation/resolve/main/frame_interpolation/film_net_fp16.safetensors",
+        "type": "frame_interpolation"
     }
 ]
