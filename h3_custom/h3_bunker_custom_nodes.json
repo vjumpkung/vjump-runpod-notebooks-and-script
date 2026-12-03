@@ -7,7 +7,6 @@
         "https://github.com/pythongosssss/ComfyUI-Custom-Scripts.git",
         "https://github.com/WASasquatch/was-node-suite-comfyui.git",
         "https://github.com/ClownsharkBatwing/RES4LYF.git",
-        "https://github.com/vjumpkung/comfyui-vjumpkung-runpod-template-resource-manager.git",
         "https://github.com/kijai/ComfyUI-MemoryVisualization.git",
         "https://github.com/PlagueKind/ComfyUI-PlagueKind-Nodes.git",
         "https://github.com/matlowai/ComfyUI-MAINodes.git",
@@ -27,6 +26,7 @@
         "https://github.com/vjumpkung/selflift-Avatar.git",
         "https://github.com/FloyoAI/ComfyUI-SoundFlow.git",
         "https://github.com/kijai/ComfyUI-GIMM-VFI.git",
-        "https://github.com/aa335615543-ux/BUNNY_H3_Conditioning_Bridge.git"
+        "https://github.com/aa335615543-ux/BUNNY_H3_Conditioning_Bridge.git",
+        "https://github.com/T8mars/comfyui-minimax-h3-audio-T8.git"
     ]
 }

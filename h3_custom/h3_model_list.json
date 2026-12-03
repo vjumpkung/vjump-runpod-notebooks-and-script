@@ -31,6 +31,18 @@
             "url": "https://gist.githubusercontent.com/vjumpkung/933b8398ca7853008d59017c425aa539/raw/99ccb675e92373e62ff67f7c25c85a8f7549da28/pi1_5.json"
         }
     ],
+    "10 Eros Max": [
+        {
+            "name": "10Eros_Max",
+            "url": "https://gist.githubusercontent.com/vjumpkung/315daab94d7d82232ffc2d407aa9459b/raw/1713b2c6d59940b1ce0b76e8ea8346904cc6ab68/10Eros_Max.json"
+        }
+    ],
+    "Merge Model": [
+        {
+            "name": "Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion",
+            "url": "https://gist.githubusercontent.com/vjumpkung/2e4d35d420a546cc09b356ea25c72d53/raw/a036dadd969509c3758a897758224e1f6a28516b/Sulphur3_10ErosMax_SingularityV2_TriPRISM_TurboFusion.json"
+        }
+    ],
     "Seedream LoRA": [
         {
             "name": "Seedream LoRA",
