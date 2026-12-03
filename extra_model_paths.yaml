@@ -17,6 +17,8 @@ runpod_worker_comfy:
   embeddings: models/embeddings/
   facedetection: models/facedetection/
   facerestore_models: models/facerestore_models/
+  fonts: models/fonts/
+  frame_interpolation: models/frame_interpolation/
   geometry_estimation: models/geometry_estimation/
   gligen: models/gligen/
   grounding-dino: models/grounding-dino/
@@ -28,12 +30,15 @@ runpod_worker_comfy:
   model_patches: models/model_patches/
   nsfw_detector: models/nsfw_detector/
   onnx: models/onnx/
+  optical_flow: models/optical_flow/
   photomaker: models/photomaker/
   reactor: models/reactor/
+  refmods: models/refmods/
   rembg: models/rembg/
   reswapper: models/reswapper/
   sam2: models/sam2/
   sams: models/sams/
+  semantic_bridge: models/semantic_bridge/
   style_models: models/style_models/
   text_encoders: models/text_encoders/
   ultralytics: models/ultralytics/
