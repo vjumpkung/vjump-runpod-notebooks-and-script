@@ -1,0 +1,22 @@
+[
+    {
+        "name": "qwen3vl_8b_int8_convrot.safetensors",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+        "type": "text_encoders"
+    },
+    {
+        "name": "ideogram_4.6_int8_convrot.safetensors",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/diffusion_models/ideogram_4.6_int8_convrot.safetensors",
+        "type": "diffusion_models"
+    },
+    {
+        "name": "qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+        "type": "loras"
+    },
+    {
+        "name": "flux2-vae.safetensors",
+        "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/vae/flux2-vae.safetensors",
+        "type": "vae"
+    }
+]
