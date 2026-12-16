@@ -34,6 +34,7 @@ DEFAULT_COMFYUI_CUSTOM_NODES_LIST='{
   ]
 }'
 export COMFYUI_CUSTOM_NODES_LIST="${COMFYUI_CUSTOM_NODES_LIST:-$DEFAULT_COMFYUI_CUSTOM_NODES_LIST}"
+
 # Custom nodes are installed by a background job on the Resource Manager API.
 # Set CUSTOM_NODES_INSTALL_TIMEOUT (seconds, default 3600) to change how long
 # this script waits for that job to finish before giving up.
@@ -41,7 +42,9 @@ export COMFYUI_CUSTOM_NODES_LIST="${COMFYUI_CUSTOM_NODES_LIST:-$DEFAULT_COMFYUI_
 export RESOURCE_MANAGER_API_URL="${RESOURCE_MANAGER_API_URL:-http://localhost:8000}"
 
 update_model_path() {
-    curl -s https://raw.githubusercontent.com/vjumpkung/vjump-runpod-notebooks-and-script/refs/heads/main/extra_model_paths.yaml >/notebooks/ComfyUI/extra_model_paths.yaml
+    curl -s \
+        https://raw.githubusercontent.com/vjumpkung/vjump-runpod-notebooks-and-script/refs/heads/main/extra_model_paths.yaml \
+        >/notebooks/ComfyUI/extra_model_paths.yaml
 }
 
 make_directory() {
@@ -52,11 +55,15 @@ make_directory() {
 update_comfyui() {
     WORKSPACE="/notebooks/ComfyUI"
     echo "Updating ComfyUI" 
-    cd $WORKSPACE
+    cd "$WORKSPACE"
     git fetch 
     git pull --ff-only
     uv pip install -r requirements.txt 
-    cd $WORKSPACE/custom_nodes/ComfyUI-Manager && git fetch -q && git pull -q  && uv pip install -q -r requirements.txt && cd $WORKSPACE
+    cd "$WORKSPACE/custom_nodes/ComfyUI-Manager" &&
+        git fetch -q &&
+        git pull -q &&
+        uv pip install -q -r requirements.txt &&
+        cd "$WORKSPACE"
     echo "Update ComfyUI Completed"
 }
 
@@ -68,7 +75,7 @@ install_custom_nodes() {
     local JOB_ID
 
     case "$CUSTOM_NODES_JSON" in
-        http://*|https://*)
+        http://* | https://*)
             echo "Downloading custom node list..."
             if ! CUSTOM_NODES_JSON="$(curl --silent --show-error --fail --location \
                 --url "$CUSTOM_NODES_JSON")"; then
@@ -265,7 +272,17 @@ install_additional_program() {
         printf 'Error: Failed to install runpodctl.\n' >&2
     }
 
-    bash -c 'set -e; apt-get update; DEBIAN_FRONTEND=noninteractive apt-get install openssh-server -y; mkdir -p ~/.ssh; cd $_; chmod 700 ~/.ssh; echo "$PUBLIC_KEY" >> authorized_keys; chmod 700 authorized_keys; service ssh start;' >/dev/null || {
+    bash -c '
+        set -e
+        apt-get update
+        DEBIAN_FRONTEND=noninteractive apt-get install openssh-server -y
+        mkdir -p ~/.ssh
+        cd $_
+        chmod 700 ~/.ssh
+        echo "$PUBLIC_KEY" >> authorized_keys
+        chmod 700 authorized_keys
+        service ssh start
+    ' >/dev/null || {
         printf 'Error: Failed to start SSH server.\n' >&2
     }
 }
@@ -276,19 +293,36 @@ install_additional() {
     if [ "$CUDA_VER" = "130" ]; then
         echo "."
     elif [ "$CUDA_VER" = "128" ]; then
-        uv pip install https://github.com/JamePeng/llama-cpp-python/releases/download/v0.3.34-cu128-Basic-linux-20260331/llama_cpp_python-0.3.34+cu128.basic-cp312-cp312-linux_x86_64.whl
-        uv pip install flash_attn_3 --find-links https://windreamer.github.io/flash-attention3-wheels/cu128_torch291
+        uv pip install \
+            https://github.com/JamePeng/llama-cpp-python/releases/download/v0.3.34-cu128-Basic-linux-20260331/llama_cpp_python-0.3.34+cu128.basic-cp312-cp312-linux_x86_64.whl
+        uv pip install flash_attn_3 \
+            --find-links https://windreamer.github.io/flash-attention3-wheels/cu128_torch291
         uv pip install flash-attn==2.8.3
-        uv pip install --pre --index-url https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/ORT-Nightly/pypi/simple/ onnxruntime-gpu==1.24.0.dev20260127002
+        uv pip install --pre \
+            --index-url https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/ORT-Nightly/pypi/simple/ \
+            onnxruntime-gpu==1.24.0.dev20260127002
     elif [ "$CUDA_VER" = "124" ]; then
-        uv pip install https://github.com/JamePeng/llama-cpp-python/releases/download/v0.3.34-cu124-Basic-linux-20260331/llama_cpp_python-0.3.34+cu124.basic-cp312-cp312-linux_x86_64.whl
+        uv pip install \
+            https://github.com/JamePeng/llama-cpp-python/releases/download/v0.3.34-cu124-Basic-linux-20260331/llama_cpp_python-0.3.34+cu124.basic-cp312-cp312-linux_x86_64.whl
         uv pip install flash-attn==2.8.3
-        uv pip install --pre --index-url https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/ORT-Nightly/pypi/simple/ onnxruntime-gpu==1.24.0.dev20260127002
+        uv pip install --pre \
+            --index-url https://aiinfra.pkgs.visualstudio.com/PublicPackages/_packaging/ORT-Nightly/pypi/simple/ \
+            onnxruntime-gpu==1.24.0.dev20260127002
     else
         echo "Unsupported or unknown CUDA version: $CUDA_VER"
     fi
+
     # test additional scripts
-    python3 -c "import importlib.util; [print(f'{n}: ' + (getattr(importlib.import_module(m), '__version__', 'installed') if importlib.util.find_spec(m) else 'NOT installed')) for n, m in [('sageattention', 'sageattention'), ('flash-attn v2', 'flash_attn'), ('flash-attn v3', 'flash_attn_3'), ('llama-cpp-python', 'llama_cpp')]]"
+    python3 -c "import importlib.util
+[
+    print(f'{n}: ' + (getattr(importlib.import_module(m), '__version__', 'installed') if importlib.util.find_spec(m) else 'NOT installed'))
+    for n, m in [
+        ('sageattention', 'sageattention'),
+        ('flash-attn v2', 'flash_attn'),
+        ('flash-attn v3', 'flash_attn_3'),
+        ('llama-cpp-python', 'llama_cpp'),
+    ]
+]"
 }
 
 download_bunker_model() {
