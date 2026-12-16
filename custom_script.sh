@@ -53,10 +53,10 @@ update_comfyui() {
     WORKSPACE="/notebooks/ComfyUI"
     echo "Updating ComfyUI" 
     cd $WORKSPACE
-    git fetch >&2/dev/null
-    git pull --ff-only >&2/dev/null
-    uv pip install -r requirements.txt >&2/dev/null
-    cd $WORKSPACE/custom_nodes/ComfyUI-Manager && git fetch -q >&2/dev/null && git pull -q >&2/dev/null && uv pip install -q -r requirements.txt >&2/dev/null && cd $WORKSPACE
+    git fetch 
+    git pull --ff-only
+    uv pip install -r requirements.txt 
+    cd $WORKSPACE/custom_nodes/ComfyUI-Manager && git fetch -q && git pull -q  && uv pip install -q -r requirements.txt && cd $WORKSPACE
     echo "Update ComfyUI Completed"
 }
 
