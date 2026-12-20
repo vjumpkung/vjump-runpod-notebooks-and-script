@@ -17,12 +17,16 @@
     ],
     "Singularity": [
         {
-            "name": "version 1.3",
+            "name": "Singularity version 1.3",
             "url": "https://gist.githubusercontent.com/vjumpkung/3dc1a35e8fc913a250d30b900bd9fe99/raw/afe16363e9aacd6fe4460347b09ba1d4e882ec2c/sin13.json"
         },
         {
-            "name": "version 2",
+            "name": "Singularity version 2",
             "url": "https://gist.githubusercontent.com/vjumpkung/dfa0dfa8ce32e49ceff1182ff8d76ee1/raw/c3929334727f4844a7b5c1391430a0408c8aa149/sin2.json"
+        },
+        {
+            "name": "Singularity version 3",
+            "url": "https://gist.githubusercontent.com/vjumpkung/6d288f2cb6bcea6bf5485140f55fb972/raw/b852cd49840dad0a449fc387815932f035f6b0e6/sin3.json"
         }
     ],
     "Pi-H3 LoRA": [
