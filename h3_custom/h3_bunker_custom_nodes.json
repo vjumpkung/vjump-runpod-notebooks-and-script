@@ -25,13 +25,15 @@
         "https://github.com/tazmannner/ComfyUI-H3-AnimeCadence.git",
         "https://github.com/vjumpkung/selflift-Avatar.git",
         "https://github.com/FloyoAI/ComfyUI-SoundFlow.git",
-        "https://github.com/kijai/ComfyUI-GIMM-VFI.git",
+        "https://github.com/unclepomedev/ComfyUI-GIMM-VFI.git",
         "https://github.com/aa335615543-ux/BUNNY_H3_Conditioning_Bridge.git",
         "https://github.com/T8mars/comfyui-minimax-h3-audio-T8.git",
         "https://github.com/alisson-anjos/ComfyUI-BFSNodes.git",
         "https://github.com/fearnworks/ComfyUI_FearnworksNodes.git",
         "https://github.com/kijai/ComfyUI-SolAttn_triton.git",
         "https://github.com/1038lab/ComfyUI-RMBG.git",
-        "https://github.com/Fannovel16/comfyui_controlnet_aux.git"
+        "https://github.com/Fannovel16/comfyui_controlnet_aux.git",
+        "https://github.com/xm6018924/BSAI-ComfyUI-H3-Film-Factory.git",
+        "https://github.com/vjumpkung/comfyui-vjump-kandinsky-6.git"
     ]
 }
